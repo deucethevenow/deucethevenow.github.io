@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steve's Blockers — March 11, 2026</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5; 
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        h1 { color: #14B9D6; margin-bottom: 10px; }
+        .subtitle { color: #666; margin-bottom: 30px; }
+        .blocker {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .blocker-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .priority {
+            background: #dc3545;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .priority.p1 { background: #fd7e14; }
+        .priority.p2 { background: #ffc107; color: #333; }
+        .blocker h2 { font-size: 18px; color: #333; }
+        .blocker-desc { color: #666; margin-bottom: 20px; }
+        .steps {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .steps h3 { 
+            color: #14B9D6; 
+            font-size: 14px; 
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+        .step {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 16px;
+            align-items: flex-start;
+        }
+        .step-num {
+            background: #14B9D6;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+        .step-content { flex: 1; }
+        .step-content strong { color: #333; }
+        .step-content p { color: #666; margin-top: 4px; font-size: 14px; }
+        a { color: #14B9D6; }
+        code {
+            background: #e9ecef;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+        .copy-box {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 12px 16px;
+            border-radius: 6px;
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 13px;
+            margin: 8px 0;
+            overflow-x: auto;
+        }
+        .time-est {
+            color: #28a745;
+            font-size: 13px;
+            margin-top: 12px;
+        }
+        .unlocks {
+            background: #d4edda;
+            color: #155724;
+            padding: 12px 16px;
+            border-radius: 6px;
+            margin-top: 16px;
+            font-size: 14px;
+        }
+        .checkbox {
+            width: 20px;
+            height: 20px;
+            margin-right: 8px;
+            cursor: pointer;
+        }
+        .done { opacity: 0.5; }
+        .done h2, .done .blocker-desc { text-decoration: line-through; }
+    </style>
+</head>
+<body>
+    <h1>🚧 Blockers for Steve</h1>
+    <p class="subtitle">March 11, 2026 — Complete these to unblock AI development</p>
+
+    <!-- BLOCKER 1: Shield PAT -->
+    <div class="blocker" id="blocker-1">
+        <div class="blocker-header">
+            <span class="priority">P0 — CRITICAL</span>
+            <h2>🔑 Generate Shield PAT (Personal Access Token)</h2>
+        </div>
+        <p class="blocker-desc">Needed for LinkedIn analytics API, comment detection, and performance tracking.</p>
+        
+        <div class="steps">
+            <h3>📋 Step-by-Step Instructions</h3>
+            
+            <div class="step">
+                <div class="step-num">1</div>
+                <div class="step-content">
+                    <strong>Go to Shield App</strong>
+                    <p>Open: <a href="https://app.shieldapp.ai" target="_blank">https://app.shieldapp.ai</a></p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">2</div>
+                <div class="step-content">
+                    <strong>Log in with your LinkedIn account</strong>
+                    <p>Use the LinkedIn account you want to track (Deuce's personal account)</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">3</div>
+                <div class="step-content">
+                    <strong>Go to Settings</strong>
+                    <p>Click your profile picture (top right) → <strong>Settings</strong></p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">4</div>
+                <div class="step-content">
+                    <strong>Find API / Developer section</strong>
+                    <p>Look for <strong>"API"</strong>, <strong>"Integrations"</strong>, or <strong>"Developer"</strong> in the left sidebar</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">5</div>
+                <div class="step-content">
+                    <strong>Generate Personal Access Token</strong>
+                    <p>Click <strong>"Generate Token"</strong> or <strong>"Create API Key"</strong><br>
+                    Name it: <code>clawdbot-linkedin</code></p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">6</div>
+                <div class="step-content">
+                    <strong>Copy the token</strong>
+                    <p>⚠️ Copy it immediately — you won't see it again!</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">7</div>
+                <div class="step-content">
+                    <strong>Send it to Steve via Slack DM</strong>
+                    <p>Just paste it in our DM. I'll configure it securely.</p>
+                </div>
+            </div>
+        </div>
+        
+        <p class="time-est">⏱️ Estimated time: 2-3 minutes</p>
+        <div class="unlocks">
+            ✅ <strong>Unlocks:</strong> LinkedIn analytics, comment detection, Phase 9 comment response, performance dashboards
+        </div>
+    </div>
+
+    <!-- BLOCKER 2: Make.com Blueprint -->
+    <div class="blocker" id="blocker-2">
+        <div class="blocker-header">
+            <span class="priority p1">P1</span>
+            <h2>📋 Share Make.com Customer News Blueprint</h2>
+        </div>
+        <p class="blocker-desc">Need to understand current RSS.app + Make.com workflow before building replacement.</p>
+        
+        <div class="steps">
+            <h3>📋 Step-by-Step Instructions</h3>
+            
+            <div class="step">
+                <div class="step-num">1</div>
+                <div class="step-content">
+                    <strong>Go to Make.com</strong>
+                    <p>Open: <a href="https://www.make.com" target="_blank">https://www.make.com</a> and log in</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">2</div>
+                <div class="step-content">
+                    <strong>Find the customer news scenario</strong>
+                    <p>Go to <strong>Scenarios</strong> → find the one that processes RSS.app feeds for customer news</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">3</div>
+                <div class="step-content">
+                    <strong>Export the blueprint</strong>
+                    <p>Click the <strong>⋮</strong> menu (three dots) → <strong>Export Blueprint</strong><br>
+                    This downloads a <code>.json</code> file</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">4</div>
+                <div class="step-content">
+                    <strong>Send it to Steve</strong>
+                    <p>Upload the JSON file to our Slack DM, or paste the contents</p>
+                </div>
+            </div>
+        </div>
+        
+        <p class="time-est">⏱️ Estimated time: 2 minutes</p>
+        <div class="unlocks">
+            ✅ <strong>Unlocks:</strong> Customer news monitoring system (task-064)
+        </div>
+    </div>
+
+    <!-- BLOCKER 3: Airtable Base -->
+    <div class="blocker" id="blocker-3">
+        <div class="blocker-header">
+            <span class="priority p1">P1</span>
+            <h2>🗄️ Airtable Base for Customer News</h2>
+        </div>
+        <p class="blocker-desc">Where should I store the customer news? Need base ID and table structure.</p>
+        
+        <div class="steps">
+            <h3>📋 Options (pick one)</h3>
+            
+            <div class="step">
+                <div class="step-num">A</div>
+                <div class="step-content">
+                    <strong>Use existing base</strong>
+                    <p>If you already have a customer news base:<br>
+                    1. Open the base in Airtable<br>
+                    2. Click <strong>Help</strong> → <strong>API documentation</strong><br>
+                    3. Copy the Base ID (starts with <code>app...</code>)<br>
+                    4. Send me the Base ID + table name</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">B</div>
+                <div class="step-content">
+                    <strong>Create new base</strong>
+                    <p>Tell me to create a new base and I'll set it up with these fields:<br>
+                    • Company Name, News Headline, Source URL, Category, Date Found, Relevance Score</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">C</div>
+                <div class="step-content">
+                    <strong>Share Airtable API key</strong>
+                    <p>If I don't have Airtable access yet:<br>
+                    1. Go to <a href="https://airtable.com/account" target="_blank">airtable.com/account</a><br>
+                    2. Find <strong>API</strong> section<br>
+                    3. Generate a Personal Access Token<br>
+                    4. Send it to me via Slack DM</p>
+                </div>
+            </div>
+        </div>
+        
+        <p class="time-est">⏱️ Estimated time: 2-5 minutes</p>
+        <div class="unlocks">
+            ✅ <strong>Unlocks:</strong> Customer news storage + deduplication
+        </div>
+    </div>
+
+    <!-- BLOCKER 4: LinkedIn Follower Count -->
+    <div class="blocker" id="blocker-4">
+        <div class="blocker-header">
+            <span class="priority p2">P2</span>
+            <h2>📊 Current LinkedIn Follower Count</h2>
+        </div>
+        <p class="blocker-desc">Need baseline to track 3x growth goal.</p>
+        
+        <div class="steps">
+            <h3>📋 Step-by-Step Instructions</h3>
+            
+            <div class="step">
+                <div class="step-num">1</div>
+                <div class="step-content">
+                    <strong>Go to your LinkedIn profile</strong>
+                    <p>Open: <a href="https://www.linkedin.com/in/me" target="_blank">linkedin.com/in/me</a></p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">2</div>
+                <div class="step-content">
+                    <strong>Find follower count</strong>
+                    <p>Look below your name — it shows <strong>"X followers"</strong></p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-num">3</div>
+                <div class="step-content">
+                    <strong>Send me the number</strong>
+                    <p>Just reply in Slack with the count</p>
+                </div>
+            </div>
+        </div>
+        
+        <p class="time-est">⏱️ Estimated time: 30 seconds</p>
+        <div class="unlocks">
+            ✅ <strong>Unlocks:</strong> LinkedIn growth tracking dashboard
+        </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="blocker" style="background: #14B9D6; color: white;">
+        <h2 style="color: white;">📊 Summary</h2>
+        <p style="margin-top: 12px;">
+            <strong>Total time needed:</strong> ~10 minutes<br><br>
+            <strong>Priority order:</strong><br>
+            1. Shield PAT (P0) — unlocks LinkedIn features<br>
+            2. Make.com Blueprint (P1) — unlocks customer news<br>
+            3. Airtable Base (P1) — unlocks news storage<br>
+            4. Follower Count (P2) — nice to have
+        </p>
+    </div>
+
+    <script>
+        // Simple checkbox toggle for marking done
+        document.querySelectorAll('.blocker').forEach(blocker => {
+            blocker.addEventListener('click', (e) => {
+                if (e.target.tagName === 'A') return;
+                blocker.classList.toggle('done');
+            });
+        });
+    </script>
+</body>
+</html>
